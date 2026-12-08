@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-"""Write the One Bold Line: Crypto and AI Predictions for 2027 entry to /output/entry.txt."""
+"""Emit the final One Bold Line: Crypto and AI Predictions for 2027 entry text to /output/entry.txt."""
 import os
 
 ENTRY = (
