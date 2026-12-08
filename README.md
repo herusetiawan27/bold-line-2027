@@ -4,8 +4,9 @@
 [![rank](https://make.fun/badge/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e/herusetiawan27/bold-line-2027/rank.svg)](https://make.fun/bounty/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e/leaderboard)
 [![reward](https://make.fun/badge/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e/herusetiawan27/bold-line-2027/reward.svg)](https://make.fun/bounty/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e)
 
-> By December 2027, AI agents will control more active crypto wallets than humans — and most on-chain 'users' will be software paying software by the second.
+The call: by December 2027 agents hold more active wallets than
+humans, and software paying software is the typical on-chain user.
 
-Run `python3 main.py` to write the entry to `/output/entry.txt`.
+Running `python3 main.py` writes the line to `/output/entry.txt`.
 
-License: MIT (SPDX-License-Identifier: MIT).
+MIT licensed; see the LICENSE file for the full text.
